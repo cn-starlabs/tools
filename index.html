@@ -1,10 +1,13 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="google-adsense-account" content="ca-pub-8628430656252100">
+  <!-- Pin the deployment directory before client-side navigation changes the URL. -->
+  <base href="./" />
+  <script>document.querySelector("base").href = document.baseURI</script>
+  
   <title>Apich Tools — Free Online Developer Utilities</title>
   <meta name="google-adsense-account" content="ca-pub-8628430656252100">
 
@@ -15,20 +18,20 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
     rel="stylesheet">
 
   <!-- Tailwind CSS -->
-  <link rel="stylesheet" href="/input-14a076f378cbf866.css" integrity="sha384-a22VXV3/h7o/y13NEUjp1TX8JPmLPC3z3NEMqmIXqR1Xg1RPlOoNmVHPsA0ICr0Z"/>
+  <link rel="stylesheet" href="./input-2633c6dd1af3dd10.css" integrity="sha384-X4T8uh6Bq2wzPg6K5HoC8nl50/bns1XFp+bUhXaEI0orfI0RgKndbxKKfYXxMwbq"/>
 
   <!-- Favicon -->
-  <link rel="icon" href="/favicon-e9cbd8f50cc65bf2.ico" integrity="sha384-YobgLXwtz0GhXVUTHml49p32guapVFlEG8UpQdDVN3kekOqkQi+qSXEpwp+yM4BW"/>
+  <link rel="icon" href="./favicon-e9cbd8f50cc65bf2.ico" integrity="sha384-YobgLXwtz0GhXVUTHml49p32guapVFlEG8UpQdDVN3kekOqkQi+qSXEpwp+yM4BW"/>
 
   <!-- WASM -->
   
 <script type="module">
-import init, * as bindings from '/apich-tools-8581f1f1e7211c1b.js';
-const wasm = await init({ module_or_path: '/apich-tools-8581f1f1e7211c1b_bg.wasm' });
+import init, * as bindings from './apich-tools-cdb0c9b96954505e.js';
+const wasm = await init({ module_or_path: './apich-tools-cdb0c9b96954505e_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -37,7 +40,7 @@ window.wasmBindings = bindings;
 dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
 
 </script>
-<link rel="modulepreload" href="/apich-tools-8581f1f1e7211c1b.js" crossorigin="anonymous" integrity="sha384-jRwIPHsL/Fp8vjjpq6FE+1Fs3uIHkWlMjsOj8s/heOJ1MvVnEKg+mnjJzVZGmr5I"><link rel="preload" href="/apich-tools-8581f1f1e7211c1b_bg.wasm" crossorigin="anonymous" integrity="sha384-yu1bzEJxhHD954uWyxdqJiWPXCnR0VrDtBoIFpKwyMIHvpqZtdFEb/7OykixYiW4" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="./apich-tools-cdb0c9b96954505e.js" crossorigin="anonymous" integrity="sha384-TSg8Qc1npjpD3wKPp6Ci7LOTAUfftogLEgy4f341a3AhDY09sSdSmA9Ggg5DYx//"><link rel="preload" href="./apich-tools-cdb0c9b96954505e_bg.wasm" crossorigin="anonymous" integrity="sha384-Q3X+rzRFTSI2zPdZSaHjzY6v31IymI3mnHjrS3iOC+pYjTuYni6Xu6niTOF6w/KK" as="fetch" type="application/wasm"></head>
 
 <body></body>
 
