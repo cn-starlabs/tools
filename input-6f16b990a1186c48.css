@@ -325,10 +325,6 @@
   .table {
     display: table;
   }
-  .size-5 {
-    width: calc(var(--spacing) * 5);
-    height: calc(var(--spacing) * 5);
-  }
   .h-2 {
     height: calc(var(--spacing) * 2);
   }
@@ -731,9 +727,6 @@
   }
   .bg-yellow-500 {
     background-color: var(--color-yellow-500);
-  }
-  .fill-current {
-    fill: currentcolor;
   }
   .p-3 {
     padding: calc(var(--spacing) * 3);
